@@ -4,7 +4,7 @@
 
 **Premium shop with VIP tiers, test drives, daily rewards, coupons and web store codes — all set in game.**
 
-![version](https://img.shields.io/badge/version-2.4.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-2.5.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -24,7 +24,7 @@ Premium shop for FiveM: players spend premium points on vehicles, weapons, items
 - **Delivery**: rewards that do not fit in the inventory wait on the Collect page
 - **Loyalty points**: part of every purchase comes back and can be changed to premium points
 - **Loyalty levels**: levels by total spent points with perks and a progress bar
-- **Made to order**: custom things and estates as cards with a ticket button (Discord link)
+- **Made to order**: custom things and estates as cards with a ticket button (Discord link, or a ticket opened right away by your Discord bot)
 - **Manual rewards**: upgrades and storage can give a "manual" reward that staff hands over, with its own Discord log
 - **Content page** in the settings panel: loyalty levels, custom and estate cards, questions of the point packs page
 - **Daily rewards**: a 7 to 31 day calendar, gifts for playtime, one free spin a day and personal discounts
@@ -99,6 +99,17 @@ Every request goes through `server/security.lua`: session token, rate limit, sma
 `client/custom.lua` and `server/custom.lua` are not escrowed. Returning `false` from a `Can*` hook cancels the action.
 
 - Server: `CanOpenShop(src)`, `CanBuy(src, product, price)`, `CanTestDrive(src, model)`, `OnSecurityViolation(src, kind, detail, count)`
+
+## Tickets with a Discord bot
+
+Switch on "Tickets with the Discord bot" in the settings panel (Shop page). The button then writes a row into the table `bxnde_premium_shop_tickets` and waits 12 seconds for the bot:
+
+1. Read the rows with `status = 'pending'` every 1-2 seconds and set `status = 'working'`.
+2. Open the ticket for `discord_id`. `subject`, `category`, `detail`, `name` (character), `pp` and `vip` tell what it is about.
+3. Set `status = 'done'` with `url` and `channel`. Set `existing = 1` when the player already had this ticket.
+4. On a problem set `status = 'error'` with `error` = `not_member`, `limit` or `failed`.
+
+The bot only needs `SELECT` and `UPDATE` on this table. Rows nobody took become `expired`.
 
 ## Server exports
 
