@@ -4,7 +4,7 @@
 
 **Premium shop with VIP tiers, test drives, daily rewards, coupons and web store codes — all set in game.**
 
-![version](https://img.shields.io/badge/version-2.1.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-2.3.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -15,7 +15,7 @@ Premium shop for FiveM: players spend premium points on vehicles, weapons, items
 
 ## Features
 
-- **Shop** (`/premiumshop`, optional key, optional radial entry): home page with featured offers, a page for every kind (vehicles, weapons, items, packages, VIP, crates), search and category filter
+- **Shop** (`/premiumshop`, optional key, optional radial entry): home page with featured offers, a page for every kind (vehicles, weapons, items, packages, VIP, upgrades, storage, crates), a player tutorial, search, category filter and favorites
 - **Products**: name, description, category, price, badge, picture (vehicle and item pictures by default), order, visibility, purchase limit per character (forever or for a number of days)
 - **Rewards**: items, weapons, vehicles (into the garage), premium points and VIP, any number per product
 - **Crates** (off by default): one random reward by weight, the chances are shown on the card
@@ -23,6 +23,10 @@ Premium shop for FiveM: players spend premium points on vehicles, weapons, items
 - **Test drive**: the player tries the vehicle in an own world at a set place for a set time, then goes back
 - **Delivery**: rewards that do not fit in the inventory wait on the Collect page
 - **Loyalty points**: part of every purchase comes back and can be changed to premium points
+- **Loyalty levels**: levels by total spent points with perks and a progress bar
+- **Made to order**: custom things and estates as cards with a ticket button (Discord link)
+- **Manual rewards**: upgrades and storage can give a "manual" reward that staff hands over, with its own Discord log
+- **Content page** in the settings panel: loyalty levels, custom and estate cards, questions of the point packs page
 - **Daily reward**: a 7 day streak with its own rewards per day
 - **Point packs**: shown with price and bonus; the Buy button opens the web store (or the own link of the pack)
 - **Web store codes**: Tebex calls a console command after a payment, the player redeems the code in the shop
