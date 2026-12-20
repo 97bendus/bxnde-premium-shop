@@ -1,5 +1,21 @@
 # Changelog
 
+## [2.5.0] - 2026-12-20
+
+### Added
+- The "Open a ticket" button can open a ticket right away with your Discord bot. The player sees the name and the link of the ticket in the shop.
+- New setting "Tickets with the Discord bot" (off by default: the button opens the Discord link as before). The README shows how to connect a bot.
+- New Discord log category for tickets.
+
+### Files
+- `CHANGELOG.md`, `README.md`, `fxmanifest.lua`
+- `client/modules/nui.lua`
+- `locales/en.json`, `locales/hu.json`
+- `server/modules/database.lua`, `server/modules/logs.lua`, `server/modules/settings.lua`
+- `server/modules/tickets.lua` (new)
+- `shared/defaults.lua`
+- `web/*`
+
 ## [2.4.1] - 2026-12-20
 
 ### Fixed
