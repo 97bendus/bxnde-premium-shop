@@ -4,7 +4,7 @@
 
 **Premium shop with VIP tiers, test drives, daily rewards, coupons and web store codes — all set in game.**
 
-![version](https://img.shields.io/badge/version-2.3.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-2.4.1-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -27,7 +27,7 @@ Premium shop for FiveM: players spend premium points on vehicles, weapons, items
 - **Made to order**: custom things and estates as cards with a ticket button (Discord link)
 - **Manual rewards**: upgrades and storage can give a "manual" reward that staff hands over, with its own Discord log
 - **Content page** in the settings panel: loyalty levels, custom and estate cards, questions of the point packs page
-- **Daily reward**: a 7 day streak with its own rewards per day
+- **Daily rewards**: a 7 to 31 day calendar, gifts for playtime, one free spin a day and personal discounts
 - **Point packs**: shown with price and bonus; the Buy button opens the web store (or the own link of the pack)
 - **Web store codes**: Tebex calls a console command after a payment, the player redeems the code in the shop
 - **Coupons**: codes with gifts, use limit, expiry, once per character
@@ -119,7 +119,7 @@ exports['bxnde-premium-shop']:OpenShop(src)
 ## Client exports
 
 ```lua
-exports['bxnde-premium-shop']:OpenShop()
+exports['bxnde-premium-shop']:OpenShop('coins') -- the page is optional
 exports['bxnde-premium-shop']:IsOpen()
 exports['bxnde-premium-shop']:IsTestDriving()
 ```
