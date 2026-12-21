@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.6.0] - 2026-12-21
+
+### Added
+- `/addpp <server id> <amount> [reason]`: staff with the players right (or the console) give premium points to an online player. The command name can be changed in the settings.
+
+### Changed
+- Smoother click animation: it always plays to the end, also when the window or the page changes, and pressed buttons come back softly.
+
+### Fixed
+- Codes of free orders (100% coupon, price 0) are accepted again.
+
+### Files
+- `CHANGELOG.md`, `README.md`, `fxmanifest.lua`
+- `locales/en.json`, `locales/hu.json`
+- `server/modules/admin.lua`
+- `server/modules/codes.lua`
+- `server/modules/settings.lua`
+- `shared/defaults.lua`
+- `web/*`
+
 ## [2.5.0] - 2026-12-20
 
 ### Added
