@@ -4,7 +4,7 @@
 
 **Premium shop with VIP tiers, test drives, daily rewards, coupons and web store codes — all set in game.**
 
-![version](https://img.shields.io/badge/version-2.5.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
+![version](https://img.shields.io/badge/version-2.6.0-3b82f6?style=for-the-badge) ![FiveM](https://img.shields.io/badge/FiveM-resource-f97316?style=for-the-badge) ![frameworks](https://img.shields.io/badge/frameworks-QBCore%20%2F%20Qbox%20%2F%20ESX-22c55e?style=for-the-badge) ![languages](https://img.shields.io/badge/languages-HU%20%2F%20EN-a855f7?style=for-the-badge) ![config](https://img.shields.io/badge/config-in%20game-0ea5e9?style=for-the-badge)
 
 </div>
 
@@ -76,6 +76,7 @@ Set the web store link on the Shop page: the Buy buttons of the point packs open
 |---|---|
 | `/premiumshop` | The shop |
 | `/premiumconfig` | Settings and staff panel |
+| `/addpp <server id> <amount> [reason]` | Gives points to an online player (needs the Players permission; the console may always use it) |
 | `create_pont` | Server console only: creates a web store code |
 | `bxnde-premium-shop:resetperms` | Server console: resets the permissions |
 
